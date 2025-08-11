@@ -1,0 +1,37 @@
+{
+    "logingPage": {
+        "userNameText": "//input[@data-test='username']",
+        "passwordText": "//input[@data-test='password']",
+        "loginButton": "//input[@data-test='login-button']"
+    },
+    "productPage": {
+        "pageTitle": "//span[@data-test='title']",
+        "addToCartFirstProdcut": "(//button[contains(text(),'Add to cart')])[1]",
+        "addToCartSecondProdcut": "(//button[contains(text(),'Add to cart')])[2]",
+        "addToCartThirdProdcut": "(//button[contains(text(),'Add to cart')])[3]"
+    },
+    "navigationBar": {
+        "cartBadge": "//span[@class='shopping_cart_badge']"
+    },
+    "cartPage": {
+        "productTitle": "//div[contains(text(),'Sauce Labs Backpack')]",
+        "checkoutButton": "//button[@data-test='checkout']"
+    },
+    "checkoutPage": {
+        "userFirstNameText": "//input[@data-test='firstName']",
+        "userLastNameText": "//input[@data-test='lastName']",
+        "postCodeText": "//input[@data-test='postalCode']",
+        "continueButton": "//input[@data-test='continue']",
+        "cancelButton": "//button[@data-test='cancel']"
+    },
+    "checkoutOverViewPage": {
+        "pageTitle": "//span[contains(text(),'Checkout: Overview')]",
+        "productTitle": "//div[contains(text(),'Sauce Labs Backpack')]",
+        "finishCheckoutButton": "//button[@data-test='finish']"
+    },
+    "checkoutCompletePage":{
+        "pageTitle": "//span[contains(text(),'Checkout: Complete!')]",
+        "checkoutThanksMessage": "//h2[contains(text(),'Thank you for your order!')]",
+        "backHomeButton": "//button[@data-test='back-to-products']"
+    }
+}
